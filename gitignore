@@ -1,0 +1,13 @@
+# Compiled Java files
+*.class
+
+# JAR files
+*.jar
+
+# Maven target folder
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
